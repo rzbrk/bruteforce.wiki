@@ -1,5 +1,8 @@
 # Welcome to the bruteforce wiki!
 
+## Simple introduction to the basics of git
+[https://rogerdudler.github.io/git-guide/index.de.html](https://rogerdudler.github.io/git-guide/index.de.html)
+
 ## SQL Commands to perform statistical queries
 
 * Number of records/rows in a table:
